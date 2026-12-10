@@ -173,6 +173,7 @@ button {
   display: flex;
   align-items: center;
   gap: var(--sketchzone-small-padding);
+  min-width: max-content;
 }
 button:hover {
   background-color: var(--sketchzone-2-active-button-background);

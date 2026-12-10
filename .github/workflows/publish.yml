@@ -4,6 +4,10 @@ on:
   push:
     branches: ["publish"]
 
+permissions:
+  id-token: write
+  contents: read
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -16,9 +20,8 @@ jobs:
         with:
           node-version: 26.x
           registry-url: 'https://registry.npmjs.org'
+          package-manager-cache: false
 
       - run: npm ci
       - run: npm run dist
-      - run: npm publish 
-        env:
-          NODE_AUTH_TOKEN: "${{ secrets.NPM_PUBLISH_TOKEN }}"
+      - run: npm stage publish 

@@ -7,7 +7,7 @@
   "homepage": "https://github.com/robsimmons/sketchzone",
   "repository": {
     "type": "git",
-    "url": "https://git.sr.ht/~robsimmons/sketchzone.git"
+    "url": "https://github.com/robsimmons/sketchzone"
   },
   "license": "GPL-3.0-only",
   "scripts": {

@@ -2,7 +2,7 @@ name: Publish NPM package
 
 on:
   push:
-    branches: ["publish"]
+    tags: ['v*']
 
 permissions:
   id-token: write
